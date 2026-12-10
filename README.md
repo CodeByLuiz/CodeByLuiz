@@ -1,6 +1,7 @@
 
 
-Hello, my name is **Luiz André**👋. I am an **information security student**, and my focus is on studying **quality software development**.
+Hello, my name is **Luiz André**👋. I am an **information security student**
+
 
 
 
