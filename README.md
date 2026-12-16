@@ -1,4 +1,4 @@
-## Olá! Eu sou o Gustavo Figueredo
+## Olá! Eu sou o Luiz André
 
 <div align="center">
   <a href="https://git.io/typing-svg">
@@ -15,7 +15,6 @@
 ## 🧠 O que eu faço
 
 -   🖥️ Desenvolvimento de Sistemas
--   ☕ Desenvolvimento em Java
 -   🐍 Desenvolvimento em Python
 -   🛜 Desenvolvimento Web
 -   🚀 Projetos Pessoais
@@ -27,12 +26,10 @@
 ## 🌐 Onde me encontrar
 
 <p align="left">
-  <a href="https://github.com/Gufigueredo">
+  <a href="https://github.com/Gufigueredo](https://github.com/CodeByLuiz">
     <img src="https://img.shields.io/badge/GitHub-Gufiguredo-181717?style=for-the-badge&logo=github" />
   </a>
-  <a href="https://instagram.com/gu_figueredo_">
-    <img src="https://img.shields.io/badge/Instagram-@gu_figueredo_-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
+
 
 <h3 align="left">Meu conjunto de tecnologia</h3>
 
