@@ -25,9 +25,8 @@ Gosto de investigar problemas, entender como as tecnologias funcionam e encontra
 - Segurança da Informação e Cibersegurança
 - AppSec e Segurança de Aplicações
 - Suporte Técnico e Infraestrutura de TI
-- Redes de Computadores e Sistemas Operacionais
-- Desenvolvimento e automação com Python
-- DevOps e ferramentas de desenvolvimento
+- Desenvolvimento e automação
+- DevOps 
 
 ## 🛠️ Tecnologias e ferramentas
 
@@ -59,17 +58,6 @@ Gosto de investigar problemas, entender como as tecnologias funcionam e encontra
 |---|---|
 | [Município Seguro](https://github.com/CodeByLuiz/Municipio-Seguro) | Política de Segurança da Informação voltada aos municípios brasileiros. |
 | [V.A.D.O.S.](https://github.com/CodeByLuiz) | Assistente virtual desenvolvido como projeto de conclusão do curso técnico em Desenvolvimento de Sistemas. |
-| [CyberLog AI](https://github.com/CodeByLuiz/X9) | Projeto experimental de análise de logs utilizando Python e inteligência artificial. |
-
-## 📚 Formação e aprendizado
-
-- Segurança da Informação — FATEC Araraquara
-- Técnico em Desenvolvimento de Sistemas — ETEC
-- Cisco: Introdução à Cibersegurança
-- Cisco: Conceitos Básicos de Redes
-- Cisco: Python Essentials 1
-- Cisco: IT Customer Support Basics
-- Cisco: Fundamentos do Hardware do Computador
 
 ## 🌐 Onde me encontrar
 
