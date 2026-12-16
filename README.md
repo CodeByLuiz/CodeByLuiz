@@ -43,8 +43,8 @@ Gosto de investigar problemas, entender como as tecnologias funcionam e encontra
 **Sistemas e ferramentas**
 
 <p>
+  <img alt="Windows" title="Windows" width="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg"/>
   <img alt="Linux" title="Linux" width="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg"/>
-  <img alt="Fedora" title="Fedora" width="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fedora/fedora-original.svg"/>
   <img alt="Git" title="Git" width="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"/>
   <img alt="GitHub" title="GitHub" width="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"/>
   <img alt="VS Code" title="VS Code" width="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg"/>
@@ -77,9 +77,7 @@ Gosto de investigar problemas, entender como as tecnologias funcionam e encontra
   <img height="180em" src="https://github-readme-stats-two-omega-43.vercel.app/api/top-langs/?username=CodeByLuiz&layout=compact&langs_count=8&bg_color=000000&title_color=ffffff&text_color=ffffff&border_color=ffffff"/>
 </div>
 
-<div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/CodeByLuiz/CodeByLuiz/output/github-contribution-grid-snake-dark.svg" alt="Animação das contribuições do GitHub"/>
-</div>
+
 
 ---
 
