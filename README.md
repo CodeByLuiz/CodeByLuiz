@@ -10,7 +10,7 @@
 
 <img align="right" alt="Cyberpunk Edgerunners" height="190px" src="./src/edgerunners.gif">
 
-## 🧠 Sobre mim
+##  Sobre mim
 
 Sou estudante de **Segurança da Informação na FATEC Araraquara** e tenho formação técnica em Desenvolvimento de Sistemas.
 
@@ -20,7 +20,7 @@ Atualmente, estou desenvolvendo meus conhecimentos em programação, sistemas op
 
 Gosto de investigar problemas, entender como as tecnologias funcionam e encontrar soluções.
 
-## 🎯 Áreas de interesse
+##  Áreas de interesse
 
 - Segurança da Informação e Cibersegurança
 - AppSec e Segurança de Aplicações
@@ -37,6 +37,7 @@ Gosto de investigar problemas, entender como as tecnologias funcionam e encontra
   <img alt="HTML5" title="HTML5" width="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"/>
   <img alt="CSS3" title="CSS3" width="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"/>
   <img alt="Java" title="Java" width="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg"/>
+  <img alt="C#" title="C#" width="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg"/>
   <img alt="SQL" title="SQL" width="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg"/>
 </p>
 
@@ -59,7 +60,7 @@ Gosto de investigar problemas, entender como as tecnologias funcionam e encontra
 | [Município Seguro](https://github.com/CodeByLuiz/Municipio-Seguro) | Política de Segurança da Informação voltada aos municípios brasileiros. |
 | [V.A.D.O.S.](https://github.com/CodeByLuiz) | Assistente virtual desenvolvido como projeto de conclusão do curso técnico em Desenvolvimento de Sistemas. |
 
-## 🌐 Onde me encontrar
+##  Onde me encontrar
 
 <p align="left">
   <a href="https://github.com/CodeByLuiz">
